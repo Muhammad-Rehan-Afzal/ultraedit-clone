@@ -1,0 +1,325 @@
+:root{
+    --color: #2E2E2E; 
+}
+.navbar{
+  background-color: #F6F6F6;
+  border: 1px solid #FFFFFF;
+  display: flex;
+  justify-content:space-around;
+  align-items: center;
+  width: 1312px;
+  height: 61.59px;
+  color: #2E2E2E;
+
+}
+img{
+  width: 130px;
+  height: 34.4px;
+}
+.links{
+  display: flex;
+  height: 38px;
+  width: 498.8px;
+  font-size: 18px;
+  margin: 0px 11px;
+}
+a{
+  text-decoration: none;
+  color: var(--color);
+}
+ul{
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+}
+ul li{
+  padding: 11px;
+}
+button{
+  height: 37.59px;
+  width: 135.09px;
+  padding: 0px 11px
+}
+.download{
+  background-color: #FFD741;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+}
+#language{
+  border: none;
+  border-radius: 4px;
+}
+
+
+/* Main Section */
+.intro{
+  height: 210.2px;
+  width: 1326px;
+  text-align: center;
+  font-size: 18px;
+  color: var(--color);
+  margin-top: 77px;
+}
+
+.windows{
+  width: 100%;
+  height:257.61px;
+  display: flex;
+  justify-content: space-between;
+}
+.windowxp{
+  width: 377.08px;
+  background-color: #F2F0EC;
+  padding: 30px 20px;
+  border-radius: 14px;
+  margin-left: 11px;
+  text-align: center;
+}
+.windowxp i{
+  font-size: 26px;
+}
+.windowxp p , a{
+  color: #B5B4B3;
+}
+.macOS{
+  width: 377.08px;
+  background-color: #F2F0EC;
+  padding: 30px 20px;
+  border-radius: 14px;
+  text-align: center;
+}
+.macOS i{
+  font-size: 26px;
+}
+.macOS p, a{
+  color: #B5B4B3;
+}
+.Linux{
+  width: 377.08px;
+  background-color: #F2F0EC;
+  padding: 30px 20px;
+  border-radius: 14px;
+  margin-right: 11px;
+  text-align: center;
+}
+.Linux i{
+  font-size: 26px;
+}
+.Linux p, a{
+  color: #B5B4B3;
+}
+
+.purchase{
+  text-align: center;
+  font-size: 21px;
+  margin: 33px;
+}
+.purchase a{
+  color: #00B6D1;
+  text-decoration: underline black;
+}
+
+
+.trial{
+  height: 1535px;
+  background-color: #F2F0E6;
+}
+.trial h2{
+  font-size: 25px;
+  text-align: center;
+  padding-top: 44px;
+}
+.IntelliTips{
+  width: 377.08px;
+  height: 356px;
+  color: var(--color);
+  margin: 33px 39px 0px 40px;
+  padding-top: 33px;
+}
+.Multi-Select{
+  width: 377.08px;
+  height: 356px;
+  color: #2E2E2E;
+   margin: 33px 39px 0px 0px;
+   padding-top: 33px;
+}
+.Live-Preview{
+  width: 377.08px;
+  height: 356px;
+  color: var(--color);
+   margin: 33px 39px 0px 0px;
+   padding-top: 33px;
+}
+.Search{
+  width: 377.08px;
+  height: 356px;
+  color: var(--color);
+  margin: 33px 39px 0px 40px;
+  padding-top: 33px;
+}
+.Column-mode{
+  width: 377.08px;
+  height: 356px;
+  color: var(--color);
+   margin: 33px 39px 0px 0px;
+   padding-top: 33px;
+}
+.Integrated{
+  width: 377.08px;
+  height: 356px;
+  color: var(--color);
+  margin: 33px 39px 0px 0px;
+  padding-top: 33px;
+}
+.Customizable{
+  width: 377.08px;
+  height: 356px;
+  color: var(--color);
+  margin: 33px 39px 0px 40px;
+  padding-top: 33px;
+}
+.Themes{
+  width: 377.08px;
+  height: 356px;
+  color: var(--color);
+  margin: 33px 39px 0px 0px;
+  padding-top: 33px;
+}
+.trial-section{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Qestions */
+.FQA{
+  padding: 24px;
+  text-align: center;
+  color: #222222;
+}
+.FQA h2{
+  font-size: 31px;
+}
+.questions{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.questions p{
+  height: 20.8;
+  width: 985px;
+  border: .5px solid black;
+  padding: 21px;
+  /* text-align: center; */
+  background-color: #F4F4F4;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* trial section */
+.exe-trial-period{
+  height: 228.59px;
+  width: 100%;
+  background-color: #F2F0EC;
+  display: flex;
+  justify-content: space-around;
+  padding-top: 44px;
+  margin-top: 44px;
+
+}
+.exe{
+  width: 436.5px;
+}
+.exe a{
+  color: #977800;
+}
+.free-trial{
+  width: 436.5px;
+}
+/* footer */
+.footer{
+  height: 283px;
+  background-color: #232323;
+  display: flex;
+  justify-content: space-around;
+  padding-top: 44px;
+  margin: 54px 31px 0px 31px;
+  border-radius: 14px 14px 0px 0px;
+}
+.company-info{
+  width: 483px;
+  height: 219px;
+  color: #FFFFFF;
+}
+.company-info h2, p{
+  padding-left: 42px;
+}
+.from-links{
+  width: 860px;
+  height: 196px;
+  display: flex;
+  justify-content: space-around;
+  color: #F2F0E6;
+  padding-left: 22px;
+}
+
+.company{
+  display: flex;
+  flex-direction: column;
+}
+.Products{
+  display: flex;
+  flex-direction: column;
+}
+.Support{
+  display: flex;
+  flex-direction: column;
+}
+.Legal{
+  display: flex;
+  flex-direction: column;
+}
+
+.signup{
+  height: 83px;
+  background-color: #232323;
+  margin: 0px 31px 44px 31px;
+  padding-bottom: 44px;
+  border-radius: 0px 0px 14px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  color: #F2F0E6;
+}
+.newsletter h4{
+  padding-left: 43px;
+}
+.newsletter p{
+  color: #B5B4B3;
+}
+.sub-button{
+  width: 287px;
+  height: 41px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #B5B4B3;
+  margin-left: 43px;
+  padding-left: 0px;
+}
+.sub-button button{
+  width: 89px;
+  height: 39px;
+  background-color: #FFD741;
+}
+.sub-button input{
+  width: 189px;
+  height: 33px;
+}
+.copyright{
+  padding-right: 22px;
+  color: #B5B4B3;
+}
+
